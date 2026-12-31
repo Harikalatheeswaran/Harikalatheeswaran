@@ -2,7 +2,9 @@
 # 💫 Hi there 👋!
 **Python Developer | Data Engineering | Ex-System Test Engineer (Brake ECUs)**
 
-I spent few years as a System Test Engineer specializing in Brake ECU Fail-Safe module rigorously testing functionalities on HIL rigs for automotive OEMs across China, Japan, India & Europe. My job was to break the software in the lab so it wouldn't break on the road.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-kalatheeswaran-619173184/)
+
+I spent a few years as a System Test Engineer specializing in Brake ECU Fail-Safe module rigorously testing functionalities on HIL rigs for automotive OEMs across China, Japan, India & Europe. My job was to break the software in the lab so it wouldn't break on the road.
 
 After years of intentionally breaking software to make it stronger, I decided to channel that energy into building instead.
 Now I spend my days crafting clean code, automating repetitive tasks, and writing solutions that (hopefully) survive their first real-world test. 
@@ -52,10 +54,10 @@ Now I spend my days crafting clean code, automating repetitive tasks, and writin
 
 ## 🔧 What I Do These Days
 
-- **APIs with FastAPI:** I build the backend, then act surprised when someone sends a string where the number goes.
-- **Data engineering & databases:** I move data from A to B, then spend the afternoon finding out why B has fewer rows.
-- **RAG systems, now and then:** I get LLMs to read the documents before they answer, instead of making things up with full confidence.
-- **Automation:** if I do something twice, it gets a script. The script takes five times longer than the task. I regret nothing.
+- **APIs with FastAPI:** The endpoint returns 200 OK. Whether things are OK is a separate discussion.
+- **Data engineering & databases:** The pipeline has never failed. It has, on occasion, succeeded with zero rows.
+- **RAG systems, occasionally:** The model is the easy part. The hard part is a 400-page PDF, scanned sideways in 2009.
+- **Automation:** If I do something twice, it gets a script. The script takes five times longer than the task. I regret nothing.
 
 ## 🚀 Things I've Built
 
@@ -67,7 +69,7 @@ Now I spend my days crafting clean code, automating repetitive tasks, and writin
 
 ## 📚 Notes (to Future Me)
 
-I forget things, so I write them down. If they help you too, even better
+I forget things, so I write them down. If they help you too, even better.
 
 | Topic | What's inside |
 |---|---|
@@ -88,25 +90,32 @@ I forget things, so I write them down. If they help you too, even better
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black)
 
 **Tools & tinkering**<br>
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
 
 ## 📊 GitHub Stats
 
 ![Hari's GitHub streak](https://streak-stats.demolab.com/?user=Harikalatheeswaran&background=000000&border=39FF14&stroke=AC69DE&ring=39FF14&fire=AC69DE&currStreakNum=39FF14&currStreakLabel=39FF14&sideNums=AC69DE&sideLabels=00E5FF&dates=B7A9CC)
+
 ![Languages in Hari's repos](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Harikalatheeswaran&theme=chartreuse_dark)
 
 ![My Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Harikalatheeswaran&bg_color=000000&color=00E5FF&title_color=39FF14&line=AC69DE&point=39FF14&area=true&area_color=AC69DE&hide_border=true)
-<!--
+
+
+<!-- Hidden stats. To show one again, move its line above this comment.
+
+![Hari's GitHub streak](https://streak-stats.demolab.com/?user=Harikalatheeswaran&background=000000&border=39FF14&stroke=AC69DE&ring=39FF14&fire=AC69DE&currStreakNum=39FF14&currStreakLabel=39FF14&sideNums=AC69DE&sideLabels=00E5FF&dates=B7A9CC)
+
+![My Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Harikalatheeswaran&bg_color=000000&color=00E5FF&title_color=39FF14&line=AC69DE&point=39FF14&area=true&area_color=AC69DE&hide_border=true)
 - **Longer period:** `&days=60` (the maximum is 90, but the labels get crowded above 40).
 - **Fixed dates:** `&from=2026-12-01&to=2026-12-31`. This stays on December forever, so you'd have to update it by hand.
 - **Clearer title:** `&custom_title=My%20last%2031%20days`
 -->
 
-## 🌐 Say Hi
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-kalatheeswaran-619173184/)
-
 ---
+
+> *"Sometimes you gotta run before you can walk."*<br>
+> Tony Stark, *Iron Man* (2008)
+
 ### `Stay Curious !`
 
 
